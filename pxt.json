@@ -1,5 +1,5 @@
 {
-    "name": "dice",
+    "name": "randomDice",
     "description": "",
     "dependencies": {
         "core": "*",
